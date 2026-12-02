@@ -12,7 +12,7 @@ permalink: /publications/
 
 2. **Wu, P.** (2026).
    *Completeness of the Bethe Ansatz.*
-   [Zenodo](https://zenodo.org/records/23833204) ·
+   [HexagonMath](https://hexagonmath.org/2611.01358v1) ·
    [PDF](/assets/Bethe-ansatz.pdf) ·
    [GitHub](https://github.com/PeterWu-Biomath/Bethe-ansatz).
 
