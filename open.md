@@ -61,7 +61,7 @@ $$
 
 This is the only unresolved case in the classification of Moore graphs of
 diameter $2$: the possible degrees are $2$, $3$, $7$, and $57$, and examples
-are known for the first three. 
+are known for the first three.
 
 Although the question is finite, a direct search must contend with an enormous
 space of possible graphs on $3250$ vertices. The common-neighbor conditions
@@ -70,11 +70,12 @@ may lead to a contradiction only much later. Moreover, one cannot restrict the
 search to highly symmetric graphs: any such Moore graph would fail to be
 vertex-transitive, ruling out many standard construction methods.
 
-See [a translation of Makhnev's work](/assets/Makhnev.pdf) [Brouwer's discussion of the problem and a claimed nonexistence proof](https://aeb.win.tue.nl/preprints/3250.pdf).
+See [a translation of Makhnev's work](/assets/Makhnev.pdf) and
+[Brouwer's discussion of the problem and a claimed nonexistence proof](https://aeb.win.tue.nl/preprints/3250.pdf).
 
-Update 11/21/2026: We construct a graph with 30 branch parents and 56 leaves per branch using incidence
-in the affine plane over $F_{29}$. It has parent degree 56, leaf degree 30, a perfect matching
-between every pair of leaf sets, and girth five. These properties make it a potential
-30-subgraph under Smith and Montemanni’s definition. [PDF](/assets/thirty_branches.pdf)  [python code](/assets/semiplane_branches.py)
-
-
+**Update (2026-11-21):** We construct a graph with 30 branch parents and 56
+leaves per branch using incidence in the affine plane over $\mathbb{F}_{29}$. It
+has parent degree 56, leaf degree 30, a perfect matching between every pair of
+leaf sets, and girth five. These properties make it a potential 30-subgraph
+under Smith and Montemanni's definition.
+[PDF](/assets/thirty_branches.pdf) · [Python code](/assets/semiplane_branches.py).

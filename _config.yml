@@ -1,8 +1,8 @@
 title: Pei Wu
 email: wupei5060309031@gmail.com
 description: >-
-  Senior Data Scientist — Computational Biology, Bioinformatics, Machine Learning.
-  Personal academic homepage.
+  Independent researcher and programmer — combinatorics, phylogenetics,
+  computational biology, and LLM-assisted mathematical research.
 baseurl: ""
 url: "https://peterwu-biomath.github.io"
 github_username: PeterWu-Biomath
@@ -20,6 +20,9 @@ minima:
 header_pages:
   - index.md
   - publications.md
+  - open.md
+  - notes.md
+  - cv.md
 
 # Build settings
 plugins:

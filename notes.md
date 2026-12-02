@@ -5,7 +5,7 @@ permalink: /notes/
 ---
 
 Assorted notes on mathematical physics, integrable systems, and representation
-theory. Each entry is a PDF compiled from the LaTeX sources in [`tex/`](https://github.com/PeterWu-Biomath/PeterWu-Biomath.github.io/tree/main/tex).
+theory, backed up from Bananaspace.
 
 1. **[The Polyakov–Wiegmann Identity](/assets/01-polyakov-wiegmann-identity.pdf)** —
    A proof of the multiplicative property of the WZW action via Stokes' theorem.
