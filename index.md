@@ -53,8 +53,9 @@ develop ideas, examine arguments, and connect mathematical reasoning with comput
 - **[Completeness of the Bethe Ansatz](https://github.com/PeterWu-Biomath/Bethe-ansatz)** —
   Counting Bethe roots via the BKK theorem, multiplicities, and roots at infinity.
   [PDF](/assets/Bethe-ansatz.pdf) · [Zenodo](https://zenodo.org/records/23833204).
-- **[Residues and Duality — TeX typesetting](https://github.com/PeterWu-Biomath/Residues-and-Duality-Tex)** —
-  A typesetting project for Robin Hartshorne's *Residues and Duality*.
+- **TeX typesetting** — Retypesetting classic mathematics books in LaTeX,
+  including Robin Hartshorne's [*Residues and Duality*](https://github.com/PeterWu-Biomath/Residues-and-Duality-Tex)
+  and Pierre Collet and Jean-Pierre Eckmann's [*Iterated Maps on the Interval as Dynamical Systems*](/assets/Collet2009.pdf).
 
 ## Software Projects
 
