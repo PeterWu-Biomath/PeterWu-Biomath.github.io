@@ -79,3 +79,27 @@ has parent degree 56, leaf degree 30, a perfect matching between every pair of
 leaf sets, and girth five. These properties make it a potential 30-subgraph
 under Smith and Montemanni's definition.
 [PDF](/assets/thirty_branches.pdf) · [Python code](/assets/semiplane_branches.py).
+
+## 5. Why does the 3d Ising model sit at a corner of the conformal bootstrap bound?
+
+In the conformal bootstrap for three-dimensional unitary conformal field theories
+with $\mathbb{Z}_2$ symmetry, crossing symmetry and unitarity of the four-point
+function $\langle \sigma \sigma \sigma \sigma \rangle$ restrict the scaling
+dimensions $(\Delta_\sigma, \Delta_\epsilon)$ of the lowest $\mathbb{Z}_2$-odd
+and $\mathbb{Z}_2$-even scalar operators to an allowed region in the
+$(\Delta_\sigma, \Delta_\epsilon)$ plane.
+
+Numerical bounds show that the upper boundary of this allowed region develops a
+sharp kink (corner), and the critical 3d Ising model
+$(\Delta_\sigma \approx 0.518149,\; \Delta_\epsilon \approx 1.412625)$ appears
+to lie precisely at this corner—becoming isolated in a tiny island once mixed
+correlators are included. Why do the scaling dimensions of the 3d Ising CFT sit
+at a corner of the bootstrap allowed region? While the phenomenon is backed by
+extensive numerical evidence and heuristic explanations (such as operator
+decoupling along the boundary), there is still no rigorous analytic proof that
+the kink exists or that the 3d Ising model saturates the bound.
+
+See El-Showk et al. (2012), [*Solving the 3D Ising Model with the Conformal Bootstrap*](https://arxiv.org/abs/1203.6064).
+
+![3d Ising model at the corner of the conformal bootstrap allowed region](/assets/ising-bootstrap-fig4.png)
+*Figure 4 from El-Showk et al. ([arXiv:1203.6064](https://arxiv.org/abs/1203.6064)): close-up of the kink in the $(\Delta_\sigma, \Delta_\epsilon)$ allowed region with the 3d Ising model error box.*
