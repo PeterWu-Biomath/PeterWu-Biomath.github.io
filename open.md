@@ -102,7 +102,7 @@ the kink exists or that the 3d Ising model saturates the bound.
 See El-Showk et al. (2012), [*Solving the 3D Ising Model with the Conformal Bootstrap*](https://arxiv.org/abs/1203.6064).
 
 <figure style="text-align: center; margin: 1.5em 0;">
-  <img src="/assets/ising-bootstrap-fig4.png" alt="3d Ising model at the corner of the conformal bootstrap allowed region" style="max-width: 100%; height: auto;">
+  <img src="/assets/ising-bootstrap-fig4.png" alt="3d Ising model at the corner of the conformal bootstrap allowed region" style="display: block; margin: 0 auto; max-width: 100%; height: auto;">
   <figcaption style="margin-top: 0.5em; font-size: 0.9em; font-style: italic;">
     Figure 4 from El-Showk et al. (<a href="https://arxiv.org/abs/1203.6064">arXiv:1203.6064</a>): close-up of the kink in the $(\Delta_\sigma, \Delta_\epsilon)$ allowed region with the 3d Ising model error box.
   </figcaption>
